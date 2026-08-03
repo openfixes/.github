@@ -17,12 +17,17 @@ official fix exists (or permanently, if there isn't going to be one).
 - What was actually tested, and what wasn't — not everything can be verified on every
   platform, and we say so rather than implying broader coverage than we have.
 
-## Current fixes
+## Current fixes and workarounds
 
 - [**mongodb-8-install-upgrade**](https://github.com/openfixes/mongodb-8-install-upgrade) —
   install/upgrade `mongodb-org` 8.0/8.2 on Ubuntu 26.04 / Debian 13 with the kernel/TCMalloc
   workaround for [SERVER-121912](https://jira.mongodb.org/browse/SERVER-121912) /
   [SERVER-125742](https://jira.mongodb.org/browse/SERVER-125742) applied automatically.
+- [**openwrt-r7500-wan-workaround**](https://github.com/openfixes/openwrt-r7500-wan-workaround) —
+  reproducible workaround and RFC patch for WAN/PPPoE instability on the Netgear Nighthawk X4
+  R7500 v1 after the DSA transition, including rollback instructions, lab notes, and the
+  `wan@eth1` conduit test for [OpenWrt issue #19701](https://github.com/openwrt/openwrt/issues/19701).
+  This is a tested workaround candidate, not a confirmed upstream fix.
 
 ## Disclaimer
 
